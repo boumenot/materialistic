@@ -161,9 +161,10 @@ class NetworkModule {
     static class LoggingInterceptor implements Interceptor {
         private final Interceptor debugInterceptor = new HttpLoggingInterceptor(
                 message -> Log.d(TAG_OK_HTTP, message))
-                .setLevel(BuildConfig.DEBUG ?
-                        HttpLoggingInterceptor.Level.BODY :
-                        HttpLoggingInterceptor.Level.NONE);
+                .setLevel(HttpLoggingInterceptor.Level.NONE);
+//                .setLevel(BuildConfig.DEBUG ?
+//                        HttpLoggingInterceptor.Level.BODY :
+//                        HttpLoggingInterceptor.Level.NONE);
 
         @Override
         public Response intercept(Chain chain) throws IOException {
