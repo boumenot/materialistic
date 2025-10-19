@@ -31,7 +31,7 @@ class AboutActivity : InjectableActivity() {
     supportActionBar!!.displayOptions = ActionBar.DISPLAY_SHOW_HOME or
         ActionBar.DISPLAY_HOME_AS_UP or ActionBar.DISPLAY_SHOW_TITLE
 
-    var versionName = ""
+    var versionName: String? = ""
     var versionCode = 0
     try {
       versionName = packageManager.getPackageInfo(packageName, 0).versionName

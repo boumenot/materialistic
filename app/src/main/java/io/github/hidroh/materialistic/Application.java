@@ -41,7 +41,7 @@ public class Application extends android.app.Application implements Injectable {
         super.onCreate();
         AppCompatDelegate.setDefaultNightMode(Preferences.Theme.getAutoDayNightMode(this));
         AlgoliaClient.sSortByTime = Preferences.isSortByRecent(this);
-        mRefWatcher = LeakCanary.install(this);
+//        mRefWatcher = LeakCanary.install(this);
 //        if (BuildConfig.DEBUG) {
 //            StrictMode.setThreadPolicy(new StrictMode.ThreadPolicy.Builder()
 //                    .detectAll()
